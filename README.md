@@ -33,7 +33,7 @@ Add the WTFGames scoped registry and the package to `Packages/manifest.json`:
     }
   ],
   "dependencies": {
-    "com.wtfgames.hephaestus.versions": "2.0.0"
+    "com.wtfgames.hephaestus.versions": "2.0.2"
   }
 }
 ```
